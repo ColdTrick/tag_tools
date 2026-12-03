@@ -1,6 +1,10 @@
 Version history
 ===============
 
+14.0.2 (2026-12-03):
+
+- fixed: verify action input
+
 14.0.1 (2026-07-30):
 
 - several small chores/fixes
